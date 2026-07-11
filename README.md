@@ -58,9 +58,9 @@ footer{text-align:center;color:#666;margin:20px}
 <h2>VI. Data and Observations</h2>
 <table>
 <tr><th>Trial</th><th>Force Applied</th><th>Observation</th><th>Motion Produced</th></tr>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
+<tr><th>1. </th><th>1. </th><th>1. </th><th>1. </th></tr>
+<tr><th>2. </th><th>2. </th><th>2. </th><th>2. </th></tr>
+<tr><th>3. </th><th>3. </th><th>3. </th><th>3. </th></tr>
 </table>
 <label>Qualitative Observations</label>
 <textarea rows="4"></textarea>
