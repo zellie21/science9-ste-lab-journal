@@ -39,9 +39,9 @@ footer{text-align:center;color:#666;margin:20px}
 <h2>III. Materials</h2>
 <table>
 <tr><th>Materials</th><th>Quantity</th></tr>
-<tr><td></td><td></td></tr><input>
-<tr><td></td><td></td></tr><input>
-<tr><td></td><td></td></tr><input>
+<input>
+<input>
+<input>
 </table>
 </section>
 
